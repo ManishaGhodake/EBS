@@ -122,3 +122,8 @@ Select your EC2 instance.
 Enter the device name, for example /dev/sdf.
 
 Click Attach volume.
+
+How to delete volume
+
+1) detach volume 
+2) delete volume
