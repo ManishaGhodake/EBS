@@ -12,7 +12,7 @@ Operating system = Windows or Linux installed on the server.
 
 EBS volume stores OS files, applications, databases, logs, and other data.
 
-How to Create an EBS Volume in AWS 
+Types of EBS Volume
 
 1. General Purpose SSD (gp3 / gp2)
 
@@ -52,6 +52,8 @@ Low-cost HDD storage.
 Used for infrequently accessed data.
 
 Not suitable for boot volumes.
+
+How to Create an EBS Volume in AWS 
 
 step 1: Open AWS Console
 Log in to your AWS account.
